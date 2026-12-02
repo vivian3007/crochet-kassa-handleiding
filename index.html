@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crochet Kassa op je iPhone zetten</title>
+<link rel="icon" href="/icons/icon-192.png">
+<style>
+  :root {
+    --bg: #faf6f2;
+    --card: #ffffff;
+    --ink: #3b2a24;
+    --muted: #7a655c;
+    --accent: #b5543a;
+    --accent-soft: #f6e4dc;
+    --line: #ead9cf;
+    --warn: #fff4d6;
+    --warn-line: #ecd48a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 0 0 12px; display: flex; gap: 12px; align-items: center; }
+  .lead { color: var(--muted); margin: 0 0 24px; }
+  .num {
+    flex: none; width: 34px; height: 34px; border-radius: 50%;
+    background: var(--accent); color: #fff; font-size: 1rem;
+    display: grid; place-items: center;
+  }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 22px 22px 16px; margin: 0 0 18px;
+  }
+  ol, ul { padding-left: 1.3em; margin: 0 0 12px; }
+  li { margin: 0 0 8px; }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); }
+  code {
+    background: var(--accent-soft); border-radius: 6px; padding: 1px 6px;
+    font: 0.95em ui-monospace, Consolas, monospace;
+  }
+  .note {
+    background: var(--warn); border: 1px solid var(--warn-line); border-radius: 12px;
+    padding: 12px 16px; margin: 0 0 18px;
+  }
+  .button {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
+    border-radius: 12px; padding: 12px 20px; margin: 4px 0 12px;
+  }
+  .button:hover { filter: brightness(1.08); }
+  .button small { font-weight: 400; opacity: 0.85; }
+  .links { list-style: none; padding: 0; }
+  .links li { margin: 0 0 10px; }
+  video {
+    display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line);
+    background: #000; margin: 4px 0 12px;
+  }
+  .path { font-weight: 600; }
+  footer { color: var(--muted); font-size: 0.9rem; text-align: center; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Crochet Kassa op je iPhone zetten</h1>
+  <p class="lead">
+    Zo zet je de kassa-app via je laptop op je iPhone, zonder App Store. Daarna kun je
+    rechtstreeks pinnen met de SumUp Solo. Je doet dit één keer; daarna alleen nog elke week
+    stap 7.
+  </p>
+
+  <div class="note">
+    <strong>Goed om te weten:</strong> met een gewone (gratis) Apple ID werkt de app
+    <strong>7 dagen</strong>. Daarna moet je hem opnieuw op je iPhone zetten (stap 7). Doe dat
+    in elk geval vlak voor een beurs. De kassa als website op je startscherm blijft altijd werken
+    als reserve.
+  </div>
+
+  <section>
+    <h2><span class="num">1</span> De app-code toevoegen in SumUp</h2>
+    <p>
+      SumUp moet weten dat de iPhone-app bij jouw account hoort. Dat doe je bij je
+      <strong>Affiliate Key</strong>. In de video hieronder zie je precies hoe.
+    </p>
+    <video controls preload="metadata" playsinline src="affiliate-key-instellen.mp4">
+      <a href="affiliate-key-instellen.mp4">Bekijk de video</a>
+    </video>
+    <ol>
+      <li>Log in op <a href="https://me.sumup.com/settings/affiliate-keys" target="_blank" rel="noopener">je SumUp-account → Affiliate Keys</a>
+        (of via <span class="path">Instellingen → Voor ontwikkelaars → Affiliate Keys</span>).</li>
+      <li>Vul bij <span class="path">Application identifier</span> dit in:
+        <code>nl.crochetkassa.app</code> en klik op <span class="path">Toevoegen</span>.</li>
+      <li>De Android-app staat er al; die laat je gewoon staan.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span> Programma's op je laptop installeren</h2>
+    <p>Je hebt drie programma's nodig. Installeer ze in deze volgorde:</p>
+    <ul class="links">
+      <li><a href="https://www.apple.com/itunes/download/win64" target="_blank" rel="noopener"><strong>iTunes</strong> (64-bit, rechtstreeks van Apple)</a></li>
+      <li><a href="https://updates.cdn-apple.com/2020/windows/001-39935-20200911-1A70AA56-F448-11EA-8CC0-99D41950005E/iCloudSetup.exe" target="_blank" rel="noopener"><strong>iCloud</strong> (rechtstreeks van Apple)</a></li>
+      <li><a href="https://sideloadly.io/SideloadlySetup64.exe" target="_blank" rel="noopener"><strong>Sideloadly</strong> (64-bit)</a>,
+        het programma dat de app op je iPhone zet (<a href="https://sideloadly.io" target="_blank" rel="noopener">website</a>)</li>
+    </ul>
+    <p>
+      <strong>Let op:</strong> gebruik deze links en <strong>niet</strong> de Microsoft Store. De
+      versies uit de Store werken niet met Sideloadly. Heb je iTunes of iCloud al uit de Store?
+      Verwijder die dan eerst.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span> De app downloaden</h2>
+    <p>Download het app-bestand en onthoud waar het staat (meestal in <span class="path">Downloads</span>).</p>
+    <a class="button" href="crochet-kassa.ipa" download="crochet-kassa.ipa">
+      ⬇ Download Crochet Kassa <small>(crochet-kassa.ipa, ± 35 MB)</small>
+    </a>
+    <p>Je browser kan waarschuwen dat dit bestand niet vaak gedownload wordt. Kies dan <span class="path">Behouden</span>.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span> De app op je iPhone zetten</h2>
+    <ol>
+      <li>Sluit je iPhone met een kabel aan op de laptop. Ontgrendel hem en tik op
+        <span class="path">Vertrouw deze computer</span>.</li>
+      <li>Open <strong>Sideloadly</strong>. Je iPhone staat bovenaan bij <span class="path">iDevice</span>.</li>
+      <li>Sleep <code>crochet-kassa.ipa</code> naar het vak met het IPA-icoon.</li>
+      <li>Vul bij <span class="path">Apple account</span> je Apple ID (e-mailadres) in en klik op <strong>Start</strong>.
+        Vul je Apple-wachtwoord in als daarom gevraagd wordt.</li>
+      <li>Vraagt Sideloadly om een code? Die stuurt Apple naar je iPhone of per sms.</li>
+      <li>Wacht tot er <span class="path">Done</span> staat.</li>
+    </ol>
+    <p>
+      Verander niets bij <span class="path">Advanced options</span>: de <span class="path">Bundle ID</span>
+      moet <code>nl.crochetkassa.app</code> blijven, net als in SumUp.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span> De app toestaan op je iPhone</h2>
+    <ol>
+      <li><span class="path">Instellingen → Privacy en beveiliging → Ontwikkelaarsmodus</span>: zet hem aan.
+        Je iPhone herstart; bevestig daarna met <span class="path">Zet aan</span>.</li>
+      <li><span class="path">Instellingen → Algemeen → VPN en apparaatbeheer</span>: tik op je Apple ID en daarna op
+        <span class="path">Vertrouw</span>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span> Pinnen met de Solo instellen</h2>
+    <ol>
+      <li>Open <strong>Crochet Kassa</strong> en log in zoals altijd.</li>
+      <li>Ga naar <span class="path">Afrekenen → Pinnen</span> en tik op <span class="path">Inloggen</span>.
+        Log in met je SumUp-account en sta <strong>Bluetooth</strong> en <strong>locatie</strong> toe.</li>
+      <li>Zet de Solo aan, houd hem in de buurt en tik op <span class="path">Solo koppelen</span>.
+        Volg de stappen op het scherm.</li>
+      <li>Staat er <span class="path">Solo verbonden</span>? Dan kun je afrekenen met
+        <span class="path">Pinnen met Solo</span>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span> Elke week (en vóór een beurs)</h2>
+    <p>Zet de app opnieuw op je iPhone, dan beginnen de 7 dagen opnieuw:</p>
+    <ul>
+      <li>Herhaal stap 4 met hetzelfde bestand. Je gegevens en inlog blijven gewoon bewaard.</li>
+      <li>Of zet in Sideloadly bij de app <strong>automatisch vernieuwen</strong> aan. Dan gebeurt
+        het vanzelf via wifi, zolang de laptop aanstaat en je iPhone op hetzelfde wifi-netwerk zit.</li>
+    </ul>
+    <p>Kleine verbeteringen aan de kassa komen vanzelf binnen ("Nieuwe versie beschikbaar").</p>
+  </section>
+
+  <section>
+    <h2><span class="num">?</span> Werkt iets niet?</h2>
+    <ul>
+      <li><strong>App opent niet meer / "niet langer beschikbaar":</strong> de 7 dagen zijn voorbij.
+        Doe stap 7. Pin intussen via de website op je startscherm.</li>
+      <li><strong>"Server Error" bij pinnen:</strong> zet locatie aan
+        (<span class="path">Instellingen → Privacy en beveiliging → Locatievoorzieningen</span>) en geef
+        Crochet Kassa toegang. Zonder locatie verwerkt SumUp geen betalingen.</li>
+      <li><strong>Solo niet verbonden:</strong> zet de Solo aan, zet Bluetooth op je iPhone aan en tik op
+        <span class="path">Verbinden</span>.</li>
+      <li><strong>Sideloadly ziet je iPhone niet:</strong> ontgrendel je iPhone, probeer een andere kabel
+        en controleer of iTunes de versie van de link uit stap 2 is.</li>
+      <li><strong>Met een gratis Apple ID</strong> kun je maximaal 3 van zulke apps tegelijk op je iPhone hebben.</li>
+    </ul>
+  </section>
+
+  <footer>Crochet Kassa · handleiding iPhone</footer>
+</main>
+</body>
+</html>
